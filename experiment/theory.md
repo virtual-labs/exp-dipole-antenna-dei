@@ -53,7 +53,7 @@ This approximation helps explain the shape. The simulator uses a precomputed com
 For a complex current phasor $\tilde I(z)$, the instantaneous signed current is
 
 $$
-i(z,t)=\operatorname{Re}\{\tilde I(z)e^{j2\pi ft}\}.
+i(z,t)=\mathrm{Re}\left[\tilde{I}(z)e^{j2\pi ft}\right].
 $$
 
 Advancing the phase by 180° reverses the signed current at every position while leaving its magnitude envelope unchanged. The animation slows this variation for observation.
