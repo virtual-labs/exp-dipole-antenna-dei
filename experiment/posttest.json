@@ -2,38 +2,89 @@
   "version": 2.0,
   "questions": [
     {
-      "question": "This is a Sample Question 1?",
+      "question": "Q1. A student wants to study the same physical dipole at 2.7, 3.0 and 3.3 GHz. Which procedure is appropriate?",
       "answers": {
-        "a": "answer1",
-        "b": "answer2",
-        "c": "answer3",
-        "d": "answer4"
+        "a": "Use Analysis Mode, retain the same length and radius, and run at each frequency.",
+        "b": "Use Design Mode to calculate a new resonant length at each frequency.",
+        "c": "Keep the frequency fixed and vary only the reference impedance.",
+        "d": "Change the radius at each frequency to maintain a constant radius-to-wavelength ratio."
       },
       "explanations": {
-        "a": "Explanation 1  <a href='www.google.com'>here</a>",
-        "b": "Explanation 2",
-        "c": "Explanation 2",
-        "d": "Explanation 2"
+        "a": "Analysis Mode keeps the physical dimensions fixed as you change frequency.",
+        "b": "Design Mode calculates a different resonant length for each frequency.",
+        "c": "Changing the reference impedance tests matching at just one frequency.",
+        "d": "Changing the wire radius changes the physical antenna."
       },
       "correctAnswer": "a",
-      "difficulty": "beginner"
+      "difficulty": "intermediate"
     },
     {
-      "question": "This is a Sample Question 2?",
+      "question": "Q2. The input impedance at 3 GHz is approximately 72.90 + j0 Ω with a 50 Ω reference. Which conclusion follows?",
       "answers": {
-        "a": "answer1",
-        "b": "answer2",
-        "c": "answer3",
-        "d": "answer4"
+        "a": "The antenna is perfectly matched because the reactance is zero.",
+        "b": "The antenna is capacitive because its resistance exceeds 50 Ω.",
+        "c": "The antenna is inductive because its resistance is positive.",
+        "d": "The antenna is resonant and reflects some incident power."
       },
       "explanations": {
-        "a": "Explanation 1  <a href='www.google.com'>here</a>",
-        "b": "Explanation 2",
-        "c": "Explanation 2",
-        "d": "Explanation 2"
+        "a": "A perfect match also requires the resistance to equal 50 Ω.",
+        "b": "Capacitive behaviour requires negative reactance. Here the reactance is zero.",
+        "c": "Inductive behaviour requires positive reactance. Positive resistance alone does not indicate inductance.",
+        "d": "Zero reactance indicates resonance. The difference between 72.90 Ω and 50 Ω causes reflection."
+      },
+      "correctAnswer": "d",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "Q3. A fixed-length dipole has reactance −57.21 Ω at 2.7 GHz and +56.16 Ω at 3.3 GHz. How does its input behavior change between these observations?",
+      "answers": {
+        "a": "From inductive to capacitive",
+        "b": "From resistive to capacitive",
+        "c": "From capacitive to inductive",
+        "d": "From inductive to purely resistive"
+      },
+      "explanations": {
+        "a": "Negative reactance at 2.7 GHz indicates capacitive behaviour.",
+        "b": "Purely resistive input requires zero reactance, which neither observation shows.",
+        "c": "Negative reactance is capacitive and positive reactance is inductive.",
+        "d": "The positive reactance at 3.3 GHz indicates an inductive input."
       },
       "correctAnswer": "c",
-      "difficulty": "beginner"
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "Q4. Which readings correspond to the same half-power direction on the three radiation pattern scales?",
+      "answers": {
+        "a": "Power 0.5, field magnitude 0.707, relative power −3.01 dB",
+        "b": "Power 0.5, field magnitude 0.5, relative power −6.02 dB",
+        "c": "Power 0.707, field magnitude 0.5, relative power −3.01 dB",
+        "d": "Power 0.25, field magnitude 0.707, relative power −6.02 dB"
+      },
+      "explanations": {
+        "a": "Half power gives a field magnitude of √0.5 ≈ 0.707 and a relative level of 10 log₁₀(0.5) ≈ −3.01 dB.",
+        "b": "A field magnitude of 0.5 gives one-quarter power, or −6.02 dB.",
+        "c": "A field magnitude of 0.5 gives normalized power of 0.25.",
+        "d": "A field magnitude of 0.707 gives approximately half power."
+      },
+      "correctAnswer": "a",
+      "difficulty": "intermediate"
+    },
+    {
+      "question": "Q5. In a sweep, the lower and upper −10 dB crossings are 2.815327 GHz and 3.133188 GHz. What are the absolute and fractional bandwidths using the arithmetic center frequency?",
+      "answers": {
+        "a": "317.86 MHz and 10.60%",
+        "b": "317.86 MHz and 10.69%",
+        "c": "158.93 MHz and 5.34%",
+        "d": "317.86 MHz and 11.29%"
+      },
+      "explanations": {
+        "a": "10.60% uses 3 GHz instead of the arithmetic centre of the two crossings.",
+        "b": "The bandwidth is 317.861 MHz. Dividing by the centre frequency of 2974.2575 MHz and multiplying by 100 gives 10.69%.",
+        "c": "158.93 MHz covers only half the interval between the crossings.",
+        "d": "11.29% uses the lower crossing as the denominator instead of the centre frequency."
+      },
+      "correctAnswer": "b",
+      "difficulty": "intermediate"
     }
   ]
 }
