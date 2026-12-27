@@ -2,37 +2,88 @@
   "version": 2.0,
   "questions": [
     {
-      "question": "This is a Sample Question 1?",
+      "question": "Q1. What is the basic structure of a symmetric center-fed dipole?",
       "answers": {
-        "a": "answer1",
-        "b": "answer2",
-        "c": "answer3",
-        "d": "answer4"
+        "a": "A single wire fed at one end above a ground plane",
+        "b": "Two equal conducting arms fed at their common center",
+        "c": "A closed conducting loop fed at one point",
+        "d": "A rectangular metal patch above a ground plane"
       },
       "explanations": {
-        "a": "Explanation 1  <a href='www.google.com'>here</a>",
-        "b": "Explanation 2",
-        "c": "Explanation 2",
-        "d": "Explanation 2"
+        "a": "A single wire above a ground plane describes a monopole.",
+        "b": "The feed lies between two conducting arms of equal length.",
+        "c": "A closed path forms a loop antenna.",
+        "d": "A metal patch over a ground plane describes a patch antenna."
+      },
+      "correctAnswer": "b",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "Q2. At 3 GHz, what is the approximate free-space half-wavelength? Use c = 3 × 10⁸ m/s.",
+      "answers": {
+        "a": "50 mm",
+        "b": "25 mm",
+        "c": "100 mm",
+        "d": "150 mm"
+      },
+      "explanations": {
+        "a": "The wavelength is 100 mm, so half of it is 50 mm.",
+        "b": "25 mm is a quarter wavelength at 3 GHz.",
+        "c": "100 mm is the full wavelength at 3 GHz.",
+        "d": "150 mm is one and a half wavelengths at 3 GHz."
       },
       "correctAnswer": "a",
       "difficulty": "beginner"
     },
     {
-      "question": "This is a Sample Question 2?",
+      "question": "Q3. Which condition defines resonance in this experiment?",
       "answers": {
-        "a": "answer1",
-        "b": "answer2",
-        "c": "answer3",
-        "d": "answer4"
+        "a": "The input resistance is zero.",
+        "b": "The input resistance equals 50 Ω.",
+        "c": "The input reactance is zero.",
+        "d": "The directivity equals 1 dBi."
       },
       "explanations": {
-        "a": "Explanation 1  <a href='www.google.com'>here</a>",
-        "b": "Explanation 2",
-        "c": "Explanation 2",
-        "d": "Explanation 2"
+        "a": "Zero resistance does not establish resonance. Check the reactance.",
+        "b": "A resistance of 50 Ω alone does not specify the reactance.",
+        "c": "At resonance, the input reactance crosses zero and the impedance is purely resistive.",
+        "d": "Directivity describes the radiation pattern and does not define resonance."
       },
       "correctAnswer": "c",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "Q4. What is the expected current magnitude at the open tips of an ideal thin-wire dipole?",
+      "answers": {
+        "a": "Approximately zero",
+        "b": "Equal to the maximum current",
+        "c": "Half of the maximum current",
+        "d": "Equal to the feed current for every length"
+      },
+      "explanations": {
+        "a": "The axial current approaches zero at each open tip.",
+        "b": "For a half-wave dipole, current peaks near the centre feed.",
+        "c": "The open end is a current node, so the current falls below half its peak value.",
+        "d": "The feed can carry substantial current while the open tips carry almost none."
+      },
+      "correctAnswer": "a",
+      "difficulty": "beginner"
+    },
+    {
+      "question": "Q5. What does the 50 Ω reference impedance represent in the simulator?",
+      "answers": {
+        "a": "The resistance of each wire arm",
+        "b": "The required radiation resistance at every frequency",
+        "c": "The series resistance automatically added at the feed",
+        "d": "The system impedance used to evaluate matching"
+      },
+      "explanations": {
+        "a": "Wire resistance depends on the conductor and its dimensions.",
+        "b": "Radiation resistance varies with the electrical length of the antenna.",
+        "c": "Selecting a reference impedance adds no physical resistor at the feed.",
+        "d": "The simulator compares the antenna impedance with 50 Ω to calculate reflection and VSWR."
+      },
+      "correctAnswer": "d",
       "difficulty": "beginner"
     }
   ]
